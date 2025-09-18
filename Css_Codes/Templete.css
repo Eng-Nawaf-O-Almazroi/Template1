@@ -1,0 +1,750 @@
+body {
+
+font-family: "Work Sans" , sans-serif;
+
+}
+
+:root {
+
+--Main_Color: #10cab7;
+
+}
+
+
+*{
+
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+
+
+}
+
+html {
+
+ scroll-behavior: smooth;
+
+}
+
+header{
+
+  background-color: rgb(255, 255, 255);
+
+}
+
+.Container {
+
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-right: auto;
+  margin-left: auto;
+  background-color: rgb(255, 255, 255);
+  
+
+}
+
+/*Fixed comp*/
+
+.S-Title {
+
+  color: rgb(35, 35, 35);
+  font-size: 100px;
+  text-align: center;
+  letter-spacing: -8px;
+  margin: 0;
+
+
+}
+
+.S-Title + p {
+
+  margin: -30px;
+  text-align: center;
+  color: rgb(186, 182, 182);
+  font-weight: 800;
+
+}
+
+@media (max-width: 600px) {
+
+.S-Title {
+
+font-size: 80px;
+
+}
+
+.S-Title + p {
+
+  margin: -20px;
+
+}
+
+}
+
+/*Small devices*/
+
+@media (min-width: 687px) {
+
+.Container {
+
+width: 750px;
+
+}
+
+}
+
+/*Mediam Devices*/
+
+
+@media (min-width: 992px) {
+
+ .Container {
+
+  width: 970px;
+
+ }
+  
+}
+
+/*Large Devices*/
+
+
+@media (min-width: 1200px) {
+
+ .Container {
+
+  width: 1170px;
+
+ }
+  
+}
+
+/* global rules done */
+
+header {
+
+ padding: 20px;
+ background-color: rgb(0, 0, 0);
+
+}
+
+header .Container {
+
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ background-color: rgb(0, 0, 0);
+
+}
+
+header .Container .Logo {
+
+ width: 80px;
+
+}
+
+header .Container .Links {
+
+ position: relative;
+  
+ 
+ 
+}
+
+header .Container .Links:hover ul {
+
+ opacity: 1;
+
+}
+
+ 
+
+
+
+header .Container .Links .Icon {
+
+ width: 40px;
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: end;
+ 
+ 
+}
+
+header .Container .Links .Icon span {
+
+ background-color: rgb(255, 255, 255);
+ margin-bottom: 8px;
+ height: 2px;
+
+}
+
+header .Container .Links .Icon span:first-child {
+
+ width: 100%;
+
+}
+
+
+header .Container .Links .Icon span:nth-child(2) {
+
+  width: 50%;
+  height: 3px;
+  transition: 0.3s;
+  
+ 
+ }
+
+ header .Container .Links:hover span:nth-child(2) {
+
+  width: 100%;
+ 
+ }
+ 
+
+header .Container .Links .Icon span:last-child {
+
+  width: 100%;
+ 
+ }
+
+ header .Container .Links ul {
+  
+  position: absolute;
+  right: 0;
+  top: calc(100% + 15px);
+  opacity: 0;
+  min-width: 200px;
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+  background-color: rgb(28, 94, 72);
+  z-index: 1;
+  transition: 0.3s;
+
+ }
+
+
+
+
+
+
+ header .Container .Links ul::before {
+  
+  position: absolute;
+  content: '';
+  border-width: 10px;
+  border-style: solid;
+  border-color: rgb(28, 94, 72) transparent transparent transparent;
+  right: 5px;
+  top: -15px;
+   
+  
+
+ }
+
+
+
+ header .Container .Links ul li:not(:last-child) {
+
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgb(44, 43, 43);
+
+ }
+
+ header .Container .Links ul a{
+
+  text-decoration: none;
+  color: white;
+  padding: 15px;
+  display: block;
+  transition: 0.3s;
+
+ }
+
+ header .Container .Links ul a:hover{
+
+  padding-left: 40px;
+
+ }
+
+
+ .Landing {
+
+  background-image: url(../Images/New-Back.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: calc(100vh - 95px);
+  position: relative;
+ 
+  
+
+ }
+
+ .Intro_Text {
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50% , -50%);
+  text-align: center;
+  width: 450px;
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 8px;
+
+ }
+
+ .Landing h1 {
+  
+  
+  margin: 0;
+  color: var(--Main_Color);
+  font-size: 50px;
+  
+
+
+ }
+
+ .Landing p {
+
+  font-size: 19px;
+  color: rgb(255, 255, 255);
+  line-height: 1.6;
+  font-weight: 700;
+  
+
+ }
+
+ .Featuers {
+
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background-color: rgb(40, 40, 40);
+
+ }
+
+ 
+ .Featuers .Container {
+ 
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  background-color: rgb(40, 40, 40);
+  padding: 10px;
+  gap: 20px;
+  
+
+ }
+
+ .Featuers .Container .Card{
+
+  text-align: center;
+  background-color: rgb(72, 65, 65);
+  padding: 10px;
+  border-radius: 8px;
+
+ }
+
+
+ .Featuers .Container .Card i {
+
+  font-size: 40px;
+  color: var(--Main_Color);
+
+ }
+
+
+ .Featuers .Container .Card h3 {
+
+  font-weight: 800;
+  margin: 30px 0;
+  color: white;
+
+ }
+
+ .Featuers .Container .Card p {
+
+  line-height: 1.5;
+  color: rgb(180, 180, 180);
+
+ }
+
+
+.Services {
+
+  background-color: rgb(45, 45, 45);
+  padding: 40px 0;
+  
+  
+
+}
+
+.Services .Container {
+
+ 
+  background-color: rgb(45, 45, 45);
+  
+  
+
+}
+
+
+.Services .Container .Services-Content {
+
+ display: grid;
+ grid-template-columns: repeat(auto-fill , minmax(300px , 1fr));
+ gap: 30px;
+ margin-top: 120px;
+
+}
+
+.Services .Container .Services-Content .Col .ser{
+
+  background-color: rgb(40, 40, 40);
+  padding: 10px;
+  display: flex;
+
+}
+
+
+.Services .Container .Services-Content .Col .ser .Ser-Info {
+
+ flex: 1;
+
+}
+
+ 
+
+.Services .Container .Services-Content .Col .ser i {
+
+flex-basis: 60px;
+font-size: 30px;
+color: var(--Main_Color)
+
+}
+
+@media (Max-width: 767px) {
+  
+  .Services .Container .Services-Content .Col .ser {
+
+    flex-direction: column;
+    text-align: center;
+
+  }
+
+
+
+
+}
+
+
+.Services .Container .Services-Content .Col .ser h3 {
+
+color: white;
+font-weight: 800;
+margin: 0px 0px 20px;
+
+}
+
+.Services .Container .Services-Content .Col .ser p {
+
+ color: grey;
+ line-height: 1.5;
+ 
+
+}
+
+.Services .Container .Services-Content .Col .Services-Image {
+
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 0;
+
+}
+
+@media (max-width: 1199px) {
+
+  .Services .Container .Services-Content .Col .Services-Image {
+
+    display: none;
+     
+  }
+ 
+
+}
+
+.Services .Container .Services-Content .Col .Services-Image img {
+
+ width: 100%;
+ height: 100%;
+
+}
+
+.Services .Container .Services-Content .Col .Services-Image::after {
+
+  content: "";
+  position: absolute;
+  width: 20%;
+  height: calc(100% + 50px);
+  right: -20px;
+  top: -25px;
+  background-color: #ffffff;
+  z-index: -1;
+
+
+}
+ 
+
+.portfolio {
+
+  background-color: rgb(40, 40, 40);
+  padding: 40px 0px;
+
+}
+
+.portfolio .Container {
+
+  background-color: rgb(40, 40, 40);
+
+}
+
+.portfolio .Container .Portfolio-content {
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill , minmax(300px , 1fr));
+  gap: 30px;
+  margin-top: 120px;
+
+}
+
+.portfolio .Container .Portfolio-content .Port {
+
+  background-color: rgb(63, 61, 61);
+ 
+
+}
+
+.portfolio .Container .Portfolio-content .Port img {
+
+ width: 100%;
+  
+
+}
+
+.portfolio .Container .Portfolio-content .Port .Port-Text {
+
+  padding: 15px;
+  color: white;
+   
+
+}
+
+.portfolio .Container .Portfolio-content .Port .Port-Text h3 {
+  
+  margin: 0 0 10px;
+
+
+}
+
+.portfolio .Container .Portfolio-content .Port .Port-Text p {
+
+ margin: 20px 0 0;
+ color: #777;
+ line-height: 1.6;
+
+}
+
+.Port-Button {
+
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+ 
+
+}
+
+.Port-Button button {
+
+ padding: 15px 30px;
+ border-radius: 8px;
+ background-color: #777;
+ border: 1px solid white;
+ color: white;
+ opacity: 0.8;
+ transition: 0.3s;
+  
+
+}
+
+ button:hover {
+
+  opacity: 1;
+  
+
+}
+
+.About-Us {
+
+  padding: 40px 0px;
+  background-color: rgb(45, 45, 45);
+
+}
+
+.About-Us .Container {
+
+  background-color: rgb(45, 45, 45);
+
+}
+
+.About-Us .Container .About-Us-Content{
+
+  display: flex;
+  justify-content: space-around;
+  margin-top: 120px;
+  padding: 20px 0;
+ 
+
+
+}
+
+@media (max-width: 991px) {
+
+  .About-Us .Container .About-Us-Content {
+
+    display: flex;
+    flex-direction: column;
+
+  }
+
+  .About-Us .Container .About-Us-Content .About-Us-Image::after , .About-Us-Image::before{
+
+    display: none;
+
+  }
+
+
+
+  .About-Us .Container .About-Us-Content .About-Us-Info {
+
+    
+   margin: 0 auto;
+    
+
+
+  }
+
+  .About-Us .Container .About-Us-Content .About-Us-Image {
+
+   margin: 0 auto 60px;
+
+  }
+  
+}
+
+.About-Us .Container .About-Us-Content .About-Us-Image {
+
+  position: relative;
+  z-index: 0;
+
+}
+
+
+.About-Us .Container .About-Us-Content .About-Us-Image::after {
+
+  content: "";
+  position: absolute;
+  width: 20%;
+  height: 91%;
+  right: -20px;
+  top: -18px;
+  background-color: white;
+  z-index: -1;
+
+
+}
+
+.About-Us .Container .About-Us-Content .About-Us-Image::before {
+
+  content: "";
+  position: absolute;
+  width: 25%;
+  height: 15%;
+  right: -90px;
+  top: 70%;
+  background-color: white;
+  z-index: -1;
+
+}
+
+
+.About-Us .Container .About-Us-Content img {
+
+  width: 300px;
+  height: 300px;
+
+}
+
+
+.About-Us .Container .About-Us-Content .About-Us-Info {
+
+   
+  width: 450px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  margin-top: -30px;
+
+}
+
+.About-Us .Container .About-Us-Content .About-Us-Info p:first-child {
+
+font-weight: 800;
+line-height: 1.8;
+color: white;
+width: 110%;
+ 
+
+}
+
+
+.About-Us .Container .About-Us-Content .About-Us-Info .About-Us-Second-p div {
+
+   height: 1px;
+   width: 55%;
+   background-color: aqua;
+
+}
+
+.About-Us .Container .About-Us-Content .About-Us-Info .About-Us-Second-p p{
+
+  font-size: 14px;
+  color: #777;
+  font-weight: 400;
+  width: 110%;
+  line-height: 1.8;
+  margin: 10px 0 0 0;
+ 
+
+}
+
+.Footer {
+
+ padding: 30px 10px;
+ text-align: center;
+ background-color: black;
+ color: white;
+
+}
+
+.Footer span {
+
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--Main_Color);
+
+}
+
+
+
